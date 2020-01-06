@@ -10,3 +10,4 @@
 
 - http://datamining.dongguk.ac.kr/lectures.html 
 - http://datamining.dongguk.ac.kr/lectures/R/_book/
+- ANOVA: https://rfriend.tistory.com/131
