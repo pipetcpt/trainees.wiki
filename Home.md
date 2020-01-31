@@ -12,3 +12,7 @@
 - http://datamining.dongguk.ac.kr/lectures/R/_book/
 - ANOVA: https://rfriend.tistory.com/131
 - http://r-statistics.co/Linear-Regression.html
+
+## 모델링 자료
+
+- https://iqrtools.intiquan.com
