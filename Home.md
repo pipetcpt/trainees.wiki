@@ -2,6 +2,10 @@
 
 @mante111 선생님, 함께 채워갑시다.
 
+## 약동학
+
+- https://www.intechopen.com/books/basic-pharmacokinetic-concepts-and-some-clinical-applications/pharmacokinetics-of-drugs-following-iv-bolus-iv-infusion-and-oral-administration
+
 ## 마크다운 문서
 
 - https://heropy.blog/2017/09/30/markdown/
