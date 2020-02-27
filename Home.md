@@ -12,6 +12,7 @@
 
 ## R, 통계 강의 자료
 
+- https://www.flutterbys.com.au/stats/course.html (가장 추천됨)
 - http://datamining.dongguk.ac.kr/lectures.html 
 - http://datamining.dongguk.ac.kr/lectures/R/_book/
 - ANOVA: https://rfriend.tistory.com/131
