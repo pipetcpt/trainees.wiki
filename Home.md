@@ -21,3 +21,7 @@
 ## 모델링 자료
 
 - https://iqrtools.intiquan.com
+
+## Python
+
+- A Byte of Python <https://python.swaroopch.com/>
