@@ -1,6 +1,10 @@
 ## 오자마자 해야 할 일
 
-1. Chocolatey (Windows) 혹은 Homebrew (macOS) 설치
+- [Github](https://github.com)에 계정을 만듭니다.
+- 그 후 아이디를 알려주세요.
+- 이 저장소를 Watch / Star 해주세요.
+
+## Chocolatey (Windows) 혹은 Homebrew (macOS) 설치
 
 **Chocolatey** https://chocolatey.org/install
 
