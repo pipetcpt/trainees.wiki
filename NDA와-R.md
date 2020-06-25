@@ -9,3 +9,4 @@ https://cran.r-project.org/web/views/ClinicalTrials.html
 https://www.r-project.org/doc/R-FDA.pdf
 https://github.com/andyofsmeg/RValidation
 http://washstat.org/presentations/20181024/Schuette.pdf
+The Role of R in Drug Discovery, Research, and Development https://rstudio.com/resources/webinars/the-role-of-r-in-drug-discovery-research-and-development/
